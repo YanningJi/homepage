@@ -1,6 +1,6 @@
 title: Yanning's Homepage
-page-top-title: Yanning
-top-section-bg-text: Personal Page
+page-top-title:
+top-section-bg-text: Yanning's Personal Page
 backgrounds:
   - static/assets/background/background.webp
 background-interval-ms: 7000
@@ -14,7 +14,7 @@ license-link:
   href: https://github.com/senli1073/senli1073.github.io/blob/main/LICENSE
 sections:
   - id: home
-    nav: top
+    nav: Home
     title: Yanning Ji #&ensp;|&ensp;姓名
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
